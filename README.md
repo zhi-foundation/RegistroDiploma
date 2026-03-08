@@ -1,5 +1,5 @@
-# RegistroDiploma
-Repositório com códigos-fonte exemplo de registro de diploma em Solidity
+# Registro de um Diploma em Solidity
+Repositório com códigos-fonte exemplo de registro de diploma em Solidity com tratamento de casos de borda e testes com Hardhat
 
 Contrato DiplomaRegistry com casos de borda tratados:
 
